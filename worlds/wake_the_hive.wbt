@@ -1,0 +1,90 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  info [ "Swarm Squad: Mission Red - wake_the_hive" ]
+  title "Swarm Squad - wake_the_hive"
+  basicTimeStep 32
+}
+Viewpoint {
+  orientation -0.5773502691896258 0.5773502691896258 0.5773502691896258 2.0943951023931957
+  position 0 0 3.4
+}
+Background {
+  skyColor [ 0.82 0.84 0.86 ]
+}
+DirectionalLight {
+  direction 0.3 0.4 -1
+  intensity 1.2
+}
+RectangleArena {
+  floorSize 2.0 2.0
+  floorTileSize 0.5 0.5
+  floorAppearance PBRAppearance {
+    baseColor 0.78 0.78 0.78
+    roughness 1
+    metalness 0
+  }
+  wallHeight 0.15
+  wallAppearance PBRAppearance {
+    baseColor 0.6 0.6 0.6
+    roughness 1
+    metalness 0
+  }
+}
+DEF GOAL Solid {
+  translation 0.550 0.500 0.150
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        emissiveColor 1 0 0
+        roughness 1
+        metalness 0
+      }
+      geometry DEF GOAL_SHAPE Cylinder {
+        height 0.3
+        radius 0.05
+      }
+    }
+  ]
+  name "red goal"
+  boundingObject USE GOAL_SHAPE
+}
+E-puck {
+  translation -0.658 0.625 0
+  rotation 0 0 1 1.657
+  name "epuck_1"
+  controller "swarm_controller"
+  camera_width 80
+  camera_height 60
+  turretSlot [
+    Pose {
+      translation 0.0095 0 -0.01135
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0 0.35 1
+            emissiveColor 0 0.15 0.5
+            roughness 1
+            metalness 0
+          }
+          geometry Cylinder {
+            height 0.0055
+            radius 0.0385
+            bottom FALSE
+            top FALSE
+          }
+        }
+      ]
+    }
+  ]
+}
+Robot {
+  name "swarm_logger"
+  controller "swarm_logger"
+  controllerArgs [ "1" "120" ]
+  supervisor TRUE
+}

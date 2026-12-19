@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+logs/
+worlds/.*.wbproj
+worlds/.*.jpg
