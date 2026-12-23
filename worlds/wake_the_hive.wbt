@@ -60,31 +60,4 @@ E-puck {
   controller "swarm_controller"
   camera_width 80
   camera_height 60
-  turretSlot [
-    Pose {
-      translation 0.0095 0 -0.01135
-      children [
-        Shape {
-          appearance PBRAppearance {
-            baseColor 0 0.35 1
-            emissiveColor 0 0.15 0.5
-            roughness 1
-            metalness 0
-          }
-          geometry Cylinder {
-            height 0.0055
-            radius 0.0385
-            bottom FALSE
-            top FALSE
-          }
-        }
-      ]
-    }
-  ]
-}
-Robot {
-  name "swarm_logger"
-  controller "swarm_logger"
-  controllerArgs [ "1" "120" ]
-  supervisor TRUE
 }

@@ -132,27 +132,6 @@ E-puck {
   controller "swarm_controller"
   camera_width 80
   camera_height 60
-  turretSlot [
-    Pose {
-      translation 0.0095 0 -0.01135
-      children [
-        Shape {
-          appearance PBRAppearance {
-            baseColor 0 0.35 1
-            emissiveColor 0 0.15 0.5
-            roughness 1
-            metalness 0
-          }
-          geometry Cylinder {
-            height 0.0055
-            radius 0.0385
-            bottom FALSE
-            top FALSE
-          }
-        }
-      ]
-    }
-  ]
 }
 E-puck {
   translation -0.782 -0.876 0
@@ -161,27 +140,6 @@ E-puck {
   controller "swarm_controller"
   camera_width 80
   camera_height 60
-  turretSlot [
-    Pose {
-      translation 0.0095 0 -0.01135
-      children [
-        Shape {
-          appearance PBRAppearance {
-            baseColor 0 0.35 1
-            emissiveColor 0 0.15 0.5
-            roughness 1
-            metalness 0
-          }
-          geometry Cylinder {
-            height 0.0055
-            radius 0.0385
-            bottom FALSE
-            top FALSE
-          }
-        }
-      ]
-    }
-  ]
 }
 E-puck {
   translation 0.892 -0.054 0
@@ -190,27 +148,6 @@ E-puck {
   controller "swarm_controller"
   camera_width 80
   camera_height 60
-  turretSlot [
-    Pose {
-      translation 0.0095 0 -0.01135
-      children [
-        Shape {
-          appearance PBRAppearance {
-            baseColor 0 0.35 1
-            emissiveColor 0 0.15 0.5
-            roughness 1
-            metalness 0
-          }
-          geometry Cylinder {
-            height 0.0055
-            radius 0.0385
-            bottom FALSE
-            top FALSE
-          }
-        }
-      ]
-    }
-  ]
 }
 E-puck {
   translation -0.043 0.250 0
@@ -219,27 +156,6 @@ E-puck {
   controller "swarm_controller"
   camera_width 80
   camera_height 60
-  turretSlot [
-    Pose {
-      translation 0.0095 0 -0.01135
-      children [
-        Shape {
-          appearance PBRAppearance {
-            baseColor 0 0.35 1
-            emissiveColor 0 0.15 0.5
-            roughness 1
-            metalness 0
-          }
-          geometry Cylinder {
-            height 0.0055
-            radius 0.0385
-            bottom FALSE
-            top FALSE
-          }
-        }
-      ]
-    }
-  ]
 }
 E-puck {
   translation 0.309 -0.785 0
@@ -248,31 +164,4 @@ E-puck {
   controller "swarm_controller"
   camera_width 80
   camera_height 60
-  turretSlot [
-    Pose {
-      translation 0.0095 0 -0.01135
-      children [
-        Shape {
-          appearance PBRAppearance {
-            baseColor 0 0.35 1
-            emissiveColor 0 0.15 0.5
-            roughness 1
-            metalness 0
-          }
-          geometry Cylinder {
-            height 0.0055
-            radius 0.0385
-            bottom FALSE
-            top FALSE
-          }
-        }
-      ]
-    }
-  ]
-}
-Robot {
-  name "swarm_logger"
-  controller "swarm_logger"
-  controllerArgs [ "4" "180" ]
-  supervisor TRUE
 }
