@@ -21,7 +21,7 @@ Open a world in Webots (File > Open World) and press Run.
 |---|---|---|
 | search | Turns on the spot to look for red, drives forward for 3 s, repeats | orange |
 | approach | Keeps the red area in the center of the image and drives forward | orange + green |
-| avoid | Turns away from the obstacle, then drives forward for 1.5 s | orange |
+| avoid | Turns away from the obstacle, then drives forward for 0.8 s | orange |
 | escape | Wheels blocked for 1 s: drives backward | orange |
 | arrived | Stops near the goal and stays there | green |
 

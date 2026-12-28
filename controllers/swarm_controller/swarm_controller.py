@@ -7,7 +7,7 @@ JOIN_WIDTH = 45             # red width in pixels: near the goal but blocked, st
 KP = 1.5                    # steering gain
 FULL_TURN = 8.2             # wheel rotation (rad) for a 360 degree turn on the spot
 FORWARD_TIME = 3.0          # s, forward time between two search turns
-AVOID_TIME = 1.5            # s, forward time after an obstacle is cleared
+AVOID_TIME = 0.8            # s, forward time after an obstacle is cleared
 STUCK_TIME = 1.0            # s, wheels not turning
 ESCAPE_TIME = 1.0           # s, backward time
 
@@ -121,9 +121,12 @@ while robot.step(TIME_STEP) != -1:
     elif red_width > 0:
         state = "approach"
     elif state != "search":
-        # Drive forward first, then turn to look around
+        # After an obstacle: turn to look around. Goal lost: drive forward first
+        if state == "avoid":
+            turn_target = FULL_TURN
+        else:
+            turn_target = 0.0
         state = "search"
-        turn_target = 0.0
         turn_start = right_position
         forward_end = time + FORWARD_TIME
 
